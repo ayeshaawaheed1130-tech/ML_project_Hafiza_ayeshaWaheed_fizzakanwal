@@ -1,0 +1,7 @@
+# Tested with Python 3.14.8 on Windows 11
+numpy==2.5.5
+pandas==3.1.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+xgboost==3.4.1
+jupyter==1.1.1

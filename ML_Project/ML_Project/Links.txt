@@ -1,0 +1,12 @@
+Dataset (public copy used in this project)
+https://www.kaggle.com/datasets/jessemostipak/hotel-booking-demand
+
+Dataset paper (original source, open access)
+N. Antonio, A. de Almeida and L. Nunes, "Hotel booking demand datasets," Data in Brief, vol. 22, pp. 41-49, 2019.
+https://doi.org/10.1016/j.dib.2018.11.126
+
+Video presentation 
+
+https://drive.google.com/drive/folders/11q42dwGQjeuscj7D_mGBKbrkqdgMlVmE?usp=sharing
+
+

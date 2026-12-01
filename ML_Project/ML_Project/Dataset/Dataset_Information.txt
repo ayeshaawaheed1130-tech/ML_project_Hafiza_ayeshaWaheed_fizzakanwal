@@ -1,0 +1,68 @@
+DATASET INFORMATION
+===================
+
+Name:      Hotel Booking Demand
+File:      hotel_bookings.csv (119,390 rows x 32 columns, 16,855,599 bytes)
+SHA-256:   7C2AE42A7353905EA136E5C2287F17C92C5435826598BFBB8491C6F0C7B1FC06
+
+Original source (open-access data article):
+  N. Antonio, A. de Almeida and L. Nunes, "Hotel booking demand datasets,"
+  Data in Brief, vol. 22, pp. 41-49, 2019. https://doi.org/10.1016/j.dib.2018.11.126
+  The data was supplied with this article, which is published under the CC BY 4.0 licence.
+
+Public copy used in this project (same 119,390 bookings, both hotels in one file):
+  https://www.kaggle.com/datasets/jessemostipak/hotel-booking-demand
+
+What the data contains
+- Real bookings from two hotels in Portugal: a resort hotel in the Algarve (40,060 bookings)
+  and a city hotel in Lisbon (79,330 bookings).
+- Arrival dates from 1 July 2015 to 31 August 2017, including bookings that arrived and
+  bookings that were cancelled.
+- The values were extracted from the hotels' property management systems as they stood on
+  the day before each booking's arrival. Hotel and customer identities were removed.
+- Target: is_canceled (1 = cancelled or no-show, 0 = the guest arrived). 37.0% of the raw
+  bookings and 27.7% of the cleaned bookings are cancelled.
+- "NULL" in agent and company is not missing data: it means the booking had no travel agent
+  or company.
+
+Columns and how this project uses them
+  hotel                           Resort Hotel or City Hotel                        model input
+  is_canceled                     1 = cancelled, 0 = not cancelled                  TARGET
+  lead_time                       days between booking and arrival                 model input
+  arrival_date_year               year of arrival                                  not used (a model cannot learn future years)
+  arrival_date_month              month of arrival                                 model input (category)
+  arrival_date_week_number        week number of arrival                           model input
+  arrival_date_day_of_month       day of the month of arrival                      model input
+  stays_in_weekend_nights         Saturday/Sunday nights booked                    model input
+  stays_in_week_nights            Monday-Friday nights booked                      model input
+  adults, children, babies        number of guests                                 model input
+  meal                            meal package (Undefined and SC = no meal)        model input ("Undefined" merged into "SC")
+  country                         country of origin (ISO 3166-1 alpha-3)           EDA only: the paper says the correct nationality
+                                                                                   is often only known at check-in
+  market_segment                  market segment (e.g. Online TA, Groups)          model input
+  distribution_channel            booking channel (e.g. TA/TO, Direct)             model input
+  is_repeated_guest               1 = guest stayed before                          model input
+  previous_cancellations          earlier bookings cancelled by this customer      model input
+  previous_bookings_not_canceled  earlier bookings kept by this customer           model input
+  reserved_room_type              room type booked (code)                          model input
+  assigned_room_type              room type finally given (code)                   REMOVED: leakage (decided at check-in)
+  booking_changes                 changes until check-in or cancellation           REMOVED: leakage (only complete after the outcome)
+  deposit_type                    No Deposit / Non Refund / Refundable             model input (read with care, see the report)
+  agent                           ID of the travel agency                          model input (category; "None" = no agent)
+  company                         ID of the company that booked or pays            model input (category; "None" = no company)
+  days_in_waiting_list            days before the booking was confirmed            model input
+  customer_type                   Transient, Transient-Party, Contract, Group      model input
+  adr                             average daily rate (EUR per night)               model input
+  required_car_parking_spaces     parking spaces requested                         REMOVED: leakage (no booking with a space was cancelled)
+  total_of_special_requests       number of special requests                       model input
+  reservation_status              Canceled / Check-Out / No-Show                   REMOVED: it is the outcome itself
+  reservation_status_date         date of the last status                          REMOVED: date of the outcome
+  arrival_weekday (new)           day of the week of arrival                       model input (made from the arrival date)
+
+Cleaning (see Results/tables/04_cleaning_log.csv)
+  Raw data                                   119,390 rows   37.0% cancelled
+  Remove exact duplicate rows                -31,994        87,396 rows left
+  Remove bookings with 0 guests                 -166        87,230 rows left
+  Remove bookings with 0 nights                 -591        86,639 rows left
+  Remove negative or extreme ADR (<0, >1000)      -2        86,637 rows left   27.7% cancelled
+  Missing children -> 0; missing country -> "Unknown"; no rows removed for these.

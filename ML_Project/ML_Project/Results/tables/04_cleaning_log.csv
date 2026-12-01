@@ -1,0 +1,6 @@
+﻿step,rows removed,rows left,cancelled %
+Raw data,0,119390,37.0
+Remove exact duplicate rows,31994,87396,27.5
+Remove bookings with 0 guests,166,87230,27.5
+Remove bookings with 0 nights,591,86639,27.7
+Remove negative or extreme ADR,2,86637,27.7

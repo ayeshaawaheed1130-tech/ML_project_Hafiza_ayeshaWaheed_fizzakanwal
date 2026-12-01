@@ -1,0 +1,29 @@
+﻿feature,group,bookings,cancelled %
+Hotel,City Hotel,53042,30.2
+Hotel,Resort Hotel,33595,23.7
+Deposit type,Non Refund,1037,94.7
+Deposit type,No Deposit,85493,26.9
+Deposit type,Refundable,107,24.3
+Market segment,Online TA,51285,35.5
+Market segment,Groups,4891,27.2
+Market segment,Aviation,222,19.8
+Market segment,Direct,11652,14.9
+Market segment,Offline TA/TO,13748,14.9
+Market segment,Corporate,4155,12.2
+Market segment,Complementary,682,12.2
+Customer type,Transient,71365,30.3
+Customer type,Contract,3119,16.4
+Customer type,Transient-Party,11617,15.3
+Customer type,Group,536,9.9
+Distribution channel,TA/TO,68650,31.2
+Distribution channel,GDS,178,20.2
+Distribution channel,Direct,12803,15.0
+Distribution channel,Corporate,5001,12.8
+Guest history,First-time guest,83493,28.4
+Guest history,Repeat guest,3144,8.2
+Special requests,0,43431,33.5
+Special requests,1,28804,22.5
+Special requests,2,11739,21.4
+Special requests,3 or more,2663,16.2
+Previous cancellations,None,84960,26.9
+Previous cancellations,1 or more,1677,68.2

@@ -1,0 +1,10 @@
+﻿column,group,bookings,cancelled %
+reservation_status,Canceled,22985,100.0
+reservation_status,Check-Out,62652,0.0
+reservation_status,No-Show,1000,100.0
+Assigned room vs reserved room,Different room,12660,4.8
+Assigned room vs reserved room,Same room,73977,31.6
+booking_changes,1 or more changes,15682,15.6
+booking_changes,No changes,70955,30.4
+required_car_parking_spaces,1 or more spaces,7290,0.0
+required_car_parking_spaces,No parking,79347,30.2

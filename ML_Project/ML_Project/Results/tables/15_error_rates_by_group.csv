@@ -1,0 +1,13 @@
+﻿grouping,group,test bookings,missed cancellations %,false alarms %
+lead time (days),0–7,5316,76.05,1.72
+lead time (days),8–30,4827,35.03,19.51
+lead time (days),31–90,6886,26.36,30.13
+lead time (days),91–180,5433,25.22,28.19
+lead time (days),181–365,3341,15.77,28.77
+lead time (days),Over 365,189,9.46,7.83
+market segment,Online TA,15383,18.82,33.6
+market segment,Offline TA/TO,4135,65.04,3.35
+market segment,Direct,3512,71.54,5.57
+market segment,Groups,1470,29.08,9.93
+market segment,Corporate,1204,62.68,3.39
+market segment,Complementary,216,77.78,2.53

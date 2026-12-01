@@ -1,0 +1,124 @@
+﻿,coefficient
+distribution_channel = other (rare),3.7439
+arrival_date_month = December,3.6429
+arrival_date_month = November,2.9206
+arrival_date_month = October,2.2533
+deposit_type = Non Refund,1.969
+market_segment = other (rare),1.792
+agent = 240,1.7583
+company = 153,1.7435
+reserved_room_type = other (rare),1.6224
+arrival_date_month = September,1.5551
+agent = 242,1.515
+agent = 134,1.4491
+agent = 9,1.2782
+arrival_date_month = August,0.9407
+agent = 86,0.8846
+agent = 250,0.8494
+previous_cancellations,0.8448
+agent = 15,0.7193
+agent = 19,0.6941
+agent = 8,0.6831
+customer_type = Transient,0.6338
+agent = None,0.6336
+company = None,0.6268
+agent = 3,0.5763
+market_segment = Corporate,0.4777
+agent = 14,0.4316
+hotel = City Hotel,0.4197
+agent = 5,0.4161
+lead_time,0.4099
+agent = 241,0.3729
+agent = 177,0.3615
+company = 45,0.3369
+agent = 196,0.3368
+agent = 298,0.3276
+agent = 21,0.2821
+agent = other (rare),0.278
+agent = 175,0.2679
+market_segment = Complementary,0.2652
+agent = 83,0.2306
+agent = 6,0.2138
+arrival_date_month = July,0.2117
+agent = 229,0.2064
+arrival_date_day_of_month,0.2058
+market_segment = Groups,0.1947
+stays_in_week_nights,0.1927
+agent = 37,0.1899
+meal = FB,0.1895
+meal = SC,0.1844
+arrival_weekday = Sunday,0.1521
+reserved_room_type = C,0.1468
+adr,0.1243
+arrival_weekday = Friday,0.1216
+agent = 85,0.1051
+agent = 1,0.0968
+arrival_weekday = Monday,0.0737
+arrival_weekday = Saturday,0.0671
+children,0.0623
+customer_type = Contract,0.0529
+agent = 96,0.0483
+agent = 314,0.0461
+adults,0.0425
+babies,0.0033
+stays_in_weekend_nights,-0.0007
+arrival_weekday = Thursday,-0.0027
+arrival_weekday = Wednesday,-0.0066
+meal = BB,-0.0097
+agent = 195,-0.0115
+days_in_waiting_list,-0.0262
+reserved_room_type = B,-0.0344
+meal = HB,-0.0433
+customer_type = Group,-0.0443
+agent = 251,-0.082
+agent = 315,-0.0841
+arrival_weekday = Tuesday,-0.0843
+hotel = Resort Hotel,-0.0987
+deposit_type = other (rare),-0.1007
+agent = 156,-0.1144
+reserved_room_type = E,-0.123
+company = other (rare),-0.1244
+reserved_room_type = D,-0.1277
+is_repeated_guest,-0.1356
+reserved_room_type = A,-0.1639
+agent = 171,-0.2137
+agent = 10,-0.2178
+market_segment = Online TA,-0.23
+agent = 273,-0.232
+reserved_room_type = G,-0.2331
+agent = 138,-0.2331
+agent = 7,-0.2448
+customer_type = Transient-Party,-0.3214
+reserved_room_type = F,-0.3267
+agent = 26,-0.3728
+arrival_date_month = June,-0.3792
+market_segment = Offline TA/TO,-0.3853
+reserved_room_type = H,-0.4395
+previous_bookings_not_canceled,-0.4499
+market_segment = Direct,-0.4914
+total_of_special_requests,-0.5738
+agent = 143,-0.6524
+company = 40,-0.6955
+agent = 11,-0.6982
+distribution_channel = GDS,-0.7024
+agent = 40,-0.7308
+agent = 27,-0.7361
+distribution_channel = TA/TO,-0.7961
+agent = 22,-0.816
+distribution_channel = Corporate,-0.8709
+agent = 243,-0.8769
+agent = 16,-0.8967
+agent = 115,-0.8993
+agent = 42,-0.9016
+arrival_date_month = May,-0.9412
+distribution_channel = Direct,-1.0536
+agent = 28,-1.2097
+market_segment = Aviation,-1.302
+arrival_date_month = April,-1.514
+deposit_type = No Deposit,-1.5474
+company = 223,-1.5665
+arrival_date_week_number,-1.9687
+arrival_date_month = March,-2.2222
+arrival_date_month = February,-2.7198
+arrival_date_month = January,-3.427
+agent = 152,-4.7079

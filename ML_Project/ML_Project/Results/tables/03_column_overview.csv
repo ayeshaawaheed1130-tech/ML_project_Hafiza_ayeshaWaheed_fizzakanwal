@@ -1,0 +1,33 @@
+﻿column,type,unique values,missing,missing %,example (first row)
+hotel,str,2,0,0.0,Resort Hotel
+is_canceled,int64,2,0,0.0,0
+lead_time,int64,479,0,0.0,342
+arrival_date_year,int64,3,0,0.0,2015
+arrival_date_month,str,12,0,0.0,July
+arrival_date_week_number,int64,53,0,0.0,27
+arrival_date_day_of_month,int64,31,0,0.0,1
+stays_in_weekend_nights,int64,17,0,0.0,0
+stays_in_week_nights,int64,35,0,0.0,0
+adults,int64,14,0,0.0,2
+children,float64,5,4,0.0,0.0
+babies,int64,5,0,0.0,0
+meal,str,5,0,0.0,BB
+country,str,177,488,0.41,PRT
+market_segment,str,8,0,0.0,Direct
+distribution_channel,str,5,0,0.0,Direct
+is_repeated_guest,int64,2,0,0.0,0
+previous_cancellations,int64,15,0,0.0,0
+previous_bookings_not_canceled,int64,73,0,0.0,0
+reserved_room_type,str,10,0,0.0,C
+assigned_room_type,str,12,0,0.0,C
+booking_changes,int64,21,0,0.0,3
+deposit_type,str,3,0,0.0,No Deposit
+agent,float64,333,16340,13.69,
+company,float64,352,112593,94.31,
+days_in_waiting_list,int64,128,0,0.0,0
+customer_type,str,4,0,0.0,Transient
+adr,float64,8879,0,0.0,0.0
+required_car_parking_spaces,int64,5,0,0.0,0
+total_of_special_requests,int64,6,0,0.0,0
+reservation_status,str,3,0,0.0,Check-Out
+reservation_status_date,str,926,0,0.0,2015-07-01
